@@ -1,8 +1,6 @@
 # Java LTS examples
 
-One small shipping program written in Java 8, 11, 17, 21 and 25. This is the code from my Medium article.
-
-Article: TK
+Article: [One Small Java Program, Written in Java 8, 11, 17, 21 and 25](https://medium.com/@aayushichourasiya/one-small-java-program-written-in-java-8-11-17-21-and-25-4b3e1a8dd0fa?sk=a3e22342b61571c81937fa46e4e136d2)
 
 | Folder | File | Shows |
 | --- | --- | --- |
